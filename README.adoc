@@ -1,2 +1,34 @@
-# java-syntax-handbook
-A structured collection of Java examples covering syntax, data structures, streams, utilities, and advanced techniques.
+= Java Syntax Handbook
+:toc:
+:icons: font
+:source-highlighter: coderay
+
+== Overview
+The *Java Syntax Handbook* is a structured collection of Java code examples that demonstrate the fundamentals of the Java programming language. Each file introduces a specific concept with simple and practical examples, making it ideal for beginners, interview preparation, or as a quick refresher for developers.
+
+== Contents
+. *day01_io.java* – Basics of input and output in Java (Scanner, System.out).
+. *day02_arrays.java* – Working with arrays: declaration, initialization, iteration.
+. *day03_strings.java* – String operations: concatenation, methods, immutability.
+. *day04_arraylist.java* – Using `ArrayList`: adding, removing, iterating elements.
+. *day05_hashmap_hashset.java* – Introduction to `HashMap` and `HashSet` for key-value and unique element storage.
+. *day06_treemap_treeset_priorityqueue.java* – Ordered collections and queues with `TreeMap`, `TreeSet`, and `PriorityQueue`.
+. *day07_java_streams.java* – Java Streams API for functional-style processing of collections.
+. *day08_java_utility_methods.java* – Commonly used utility methods (sorting, searching, etc.).
+. *day09_advanced_techniques.java* – Advanced techniques and patterns for problem-solving in Java.
+
+== How to Run
+Clone or download the repository, then compile and run the examples:
+
+[source,bash]
+----
+javac filename.java
+java classname
+----
+
+Each file is self-contained and demonstrates the concepts listed.
+
+== Ideal For
+* Students learning Java fundamentals
+* Interview preparation
+* Developers revisiting Java basics with concise examples
