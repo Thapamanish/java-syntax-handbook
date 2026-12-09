@@ -1,34 +1,30 @@
 = Java Syntax Handbook
-:toc:
-:icons: font
-:source-highlighter: coderay
 
-== Overview
-The *Java Syntax Handbook* is a structured collection of Java code examples that demonstrate the fundamentals of the Java programming language. Each file introduces a specific concept with simple and practical examples, making it ideal for beginners, interview preparation, or as a quick refresher for developers.
+NOTE: *Retired.* This handbook is preserved as a reference for learning Java through focused examples.
 
-== Contents
-. *day01_io.java* – Basics of input and output in Java (Scanner, System.out).
-. *day02_arrays.java* – Working with arrays: declaration, initialization, iteration.
-. *day03_strings.java* – String operations: concatenation, methods, immutability.
-. *day04_arraylist.java* – Using `ArrayList`: adding, removing, iterating elements.
-. *day05_hashmap_hashset.java* – Introduction to `HashMap` and `HashSet` for key-value and unique element storage.
-. *day06_treemap_treeset_priorityqueue.java* – Ordered collections and queues with `TreeMap`, `TreeSet`, and `PriorityQueue`.
-. *day07_java_streams.java* – Java Streams API for functional-style processing of collections.
-. *day08_java_utility_methods.java* – Commonly used utility methods (sorting, searching, etc.).
-. *day09_advanced_techniques.java* – Advanced techniques and patterns for problem-solving in Java.
+The examples progress from console input and basic syntax to arrays, strings, collections, and streams.
 
-== How to Run
-Clone or download the repository, then compile and run the examples:
+== Start here
 
-[source,bash]
+* link:day01_io.java[Console input and output]
+* link:day02_arrays.java[Arrays and everyday operations]
+* link:day03_strings.java[Strings]
+* link:day04_arraylist.java[ArrayList] and link:day05_hashmap_hashset.java[HashMap and HashSet]
+* link:day06_treemap_treeset_priorityqueue.java[TreeMap, TreeSet, and PriorityQueue]
+* link:day07_java_streams.java[Streams], link:day08_java_utility_methods.java[utilities], and link:day09_advanced_techniques.java[advanced techniques]
+
+== Run the array example
+
+The files have day-prefixed names for browsing. When an example declares a public class, copy it to a temporary file named for that class before compiling. The array example was verified with JDK 21.
+
+[source,sh]
 ----
-javac filename.java
-java classname
+out=$(mktemp -d)
+cp day02_arrays.java "$out/ArrayOperations.java"
+javac -d "$out" "$out/ArrayOperations.java"
+java -cp "$out" ArrayOperations
 ----
 
-Each file is self-contained and demonstrates the concepts listed.
+The output starts with the array length and the sorted sample values.
 
-== Ideal For
-* Students learning Java fundamentals
-* Interview preparation
-* Developers revisiting Java basics with concise examples
+See the link:LICENSE[existing license] for the terms that accompany this repository.
